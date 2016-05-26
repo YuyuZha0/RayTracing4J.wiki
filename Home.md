@@ -5,4 +5,4 @@ Until now Simple Object like PointSource,Sphere and Plain has been build as mode
 Transparent Object is supported.
 Be careful with parameters,they where change the result significantly.
 Here is the result if you run the demo 'App.java'.
-![Result](D:\raytracing\2016-05-26-b8350128-506f-4bba-9418-a8ff0b20f7d7.png)
+![result](https://github.com/YuyuZha0/RayTracing4J/blob/master/raytracing/src/main/resources/2016-05-26-b8350128-506f-4bba-9418-a8ff0b20f7d7.png)
