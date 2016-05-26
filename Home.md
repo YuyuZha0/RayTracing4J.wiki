@@ -1,7 +1,7 @@
 ## Welcome to the RayTracing4J wiki!
 * It is an implementation of ray tracing with java.
 * It was designed to be expandable.
-* Until now Simple Object like PointSource,Sphere and Plain has been build as model which can be added to scene.
+* Until now Simple Object like PointSource,Sphere and Plain has been built as model which can be added to scene.
 * Transparent Object is supported.
 * Be careful with parameters,they where change the result significantly.
 
